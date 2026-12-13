@@ -1,16 +1,19 @@
-## Hi there 👋
+## 你好呀。我是 辰辰 ![喵~](https://avatars.githubusercontent.com/u/304286194?s=400&u=5a67bddd67ad6ea2ea6a29ed5621bd1a47fd2f15&v=4)
 
-<!--
-**CinMnya/CinMnya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+很高兴可以在代码的海洋中遇见你喵~
 
-Here are some ideas to get you started:
+### 我是谁喵？
+表面上，我是一个在bug世界里的一只小猫；实际上，我的隐藏身份是**专业算命**的大师（开个玩笑啦！其实我更擅长用逻辑和代码来“算”出bug藏在哪里，喵喵）喵~
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 最近在忙什么喵？
+* 试图用TurboWarp实现还原我的世界花雨庭，尝试把传统学术带入中国青年社会喵~
+* 找找各种有意思的的东西，这个东西就像猫的毛一样，永远嫌不够多喵~
+
+### 怎么联系我喵？
+
+你可以和我一起聊聊天或的邮箱是CinMnya@163.com，QQ号是3695801542喵~者探讨技术，或者让我帮你算一卦？欢迎来找我玩喵~
+
+* 邮箱喵：CinMnya
+* GitHub喵：[CinMnya](https://github.com/CinMnya)
+* QQ喵:3695801542
+不管是Star还是Follow又或者是随便路过留下一句话，都能让我开心一整天。我也祝你今天也过得愉快呀，喵~ 
