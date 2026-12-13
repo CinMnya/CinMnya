@@ -1,4 +1,5 @@
-## 你好呀。我是 辰辰 ![喵~](https://avatars.githubusercontent.com/u/304286194?s=400&u=5a67bddd67ad6ea2ea6a29ed5621bd1a47fd2f15&v=4)
+[喵~](https://avatars.githubusercontent.com/u/304286194?s=400&u=5a67bddd67ad6ea2ea6a29ed5621bd1a47fd2f15&v=4)
+## 你好呀。我是 辰辰 !
 
 很高兴可以在代码的海洋中遇见你喵~
 
