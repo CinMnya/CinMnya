@@ -13,8 +13,9 @@
 
 你可以和我一起聊聊天或者探讨技术，或者让我帮你算一卦？欢迎来找我玩喵~
 
-* 邮箱喵：CinMnya
+* 邮箱喵：CinMnya@163.com
 * GitHub喵：[CinMnya](https://github.com/CinMnya)
 * QQ喵:3695801542
+* 我的世界各论坛（MineBBS,MCMod,KLPBBS,红石中继器,BBSMC,MCBBS纪念版,HytaleCN,Minecraft-HK community）喵:chenchenmiao
 
 不管是Star还是Follow又或者是随便路过留下一句话，都能让我开心一整天。我也祝你今天也过得愉快呀，喵~ 
